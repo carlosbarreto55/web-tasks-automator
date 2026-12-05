@@ -12,3 +12,4 @@ This repository uses the Pedroca Skills framework:
 ## Active specs
 
 - [`docs/specs/classroom-price-watch.md`](docs/specs/classroom-price-watch.md): Classroom and price watch collector, with Hermes Agent handling delivery.
+  Tickets: [`docs/tickets/classroom-price-watch/`](docs/tickets/classroom-price-watch/), work the frontier (tickets whose blockers are done).
